@@ -27,7 +27,7 @@ export const LEGAL = {
   lastUpdated: "7 October 2026",
 
   /** The legal entity that operates Creator Lock and contracts with customers. */
-  operatorName: "MERIDIAN VERTEX LLC" as string | null,
+  operatorName: "CREATORLOCK LLC" as string | null,
   /** Where that entity is registered. */
   operatorJurisdiction: "Texas, United States" as string | null,
   /**

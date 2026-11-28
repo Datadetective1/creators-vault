@@ -99,13 +99,14 @@ test.describe("policies", () => {
   test("Creator Lock is the public brand; the legal operator appears only on legal pages", async ({ page }) => {
     await page.goto("/");
     await expect(page.locator("footer")).toContainText("Creator Lock. All rights reserved.");
-    expect((await page.textContent("body")) ?? "").not.toMatch(/MERIDIAN VERTEX/i);
+    expect((await page.textContent("body")) ?? "").not.toMatch(/CREATORLOCK LLC|MERIDIAN VERTEX/i);
     expect((await page.textContent("body")) ?? "").not.toContain("MacArthur");
 
     for (const href of ["/terms", "/privacy"]) {
       await page.goto(href);
       const main = (await page.textContent("main")) ?? "";
-      expect(main).toContain("MERIDIAN VERTEX LLC");
+      expect(main).toContain("CREATORLOCK LLC");
+      expect(main).not.toMatch(/MERIDIAN VERTEX/i);
       expect(main).toContain("Texas, United States");
       expect(main).toContain("817 S MacArthur Blvd, Ste 115 #1040, Coppell, TX 75019, USA");
     }

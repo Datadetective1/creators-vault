@@ -62,8 +62,9 @@ for (const locale of ["en", "hi", "bn"] as const) {
       // One plan, own brand: no free tier, no old price, no operator name in the UI.
       expect(text, `${path} legacy plan copy in ${locale}`).not.toMatch(/Start free|20 GB|\$4\b/);
       if (!["/terms", "/privacy", "/refunds"].includes(path)) {
-        expect(text, `${path} operator name in ${locale}`).not.toMatch(/MERIDIAN VERTEX/i);
+        expect(text, `${path} operator name in ${locale}`).not.toMatch(/CREATORLOCK LLC/i);
       }
+      expect(text, `${path} old operator name in ${locale}`).not.toMatch(/MERIDIAN VERTEX/i);
     }
 
     await page.goto("/");

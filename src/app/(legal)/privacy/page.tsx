@@ -31,8 +31,7 @@ export default function PrivacyPage() {
           described here.
         </p>
         <p>
-          Our mailing address is <Detail field="mailingAddress" />. For any privacy question or
-          request, contact <Detail field="privacyEmail" />.
+          For any privacy question or request, contact <Detail field="privacyEmail" />.
         </p>
       </Section>
 

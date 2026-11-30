@@ -31,12 +31,6 @@ export const LEGAL = {
   /** Where that entity is registered. */
   operatorJurisdiction: "Texas, United States" as string | null,
   /**
-   * Business mailing address. Shown only where a legal/business address is
-   * appropriate (the "who we are" sections of the Terms and Privacy Policy),
-   * never in marketing areas of the site.
-   */
-  mailingAddress: "817 S MacArthur Blvd, Ste 115 #1040, Coppell, TX 75019, USA" as string | null,
-  /**
    * Contact addresses, confirmed by the owner and verified on 26 September 2026
    * to be accepted by creatorlock.app's Cloudflare Email Routing.
    */
@@ -83,7 +77,6 @@ export type ProposedTermKey = keyof typeof PROPOSED_TERMS;
 export type LegalPlaceholderKey =
   | "operatorName"
   | "operatorJurisdiction"
-  | "mailingAddress"
   | "supportEmail"
   | "privacyEmail"
   | "billingEmail"
@@ -95,7 +88,6 @@ export type LegalPlaceholderKey =
 export const PLACEHOLDER_LABELS: Record<LegalPlaceholderKey, string> = {
   operatorName: "legal name of the business that operates Creator Lock",
   operatorJurisdiction: "where that business is registered",
-  mailingAddress: "business mailing address",
   supportEmail: "support email",
   privacyEmail: "privacy email",
   billingEmail: "billing email",

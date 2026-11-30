@@ -108,7 +108,7 @@ test.describe("policies", () => {
       expect(main).toContain("CREATORLOCK LLC");
       expect(main).not.toMatch(/MERIDIAN VERTEX/i);
       expect(main).toContain("Texas, United States");
-      expect(main).toContain("817 S MacArthur Blvd, Ste 115 #1040, Coppell, TX 75019, USA");
+      expect(main).not.toMatch(/MacArthur|Coppell|mailing address/i);
     }
 
     await page.goto("/refunds");

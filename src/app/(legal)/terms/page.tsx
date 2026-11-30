@@ -33,8 +33,7 @@ export default function TermsPage() {
           &ldquo;you&rdquo; means the person using {name}.
         </p>
         <p>
-          Our mailing address is <Detail field="mailingAddress" />. For help with your account,
-          email <Detail field="supportEmail" />. Formal legal notices should be sent to{" "}
+          For help with your account, email <Detail field="supportEmail" />. Formal legal notices should be sent to{" "}
           <Detail field="legalEmail" />.
         </p>
       </Section>

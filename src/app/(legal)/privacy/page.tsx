@@ -64,7 +64,9 @@ export default function PrivacyPage() {
           </li>
         </List>
         <p>
-          We do not use advertising or analytics trackers, and we do not build profiles of you.
+          We count page visits with Cloudflare Web Analytics, which sets no cookies and does not
+          track you across sites. We do not use advertising trackers, and we do not build profiles
+          of you.
         </p>
       </Section>
 
@@ -133,7 +135,7 @@ export default function PrivacyPage() {
           </li>
           <li>
             <strong className="text-cream-50">Cloudflare</strong> — provides the domain name
-            service for creatorlock.app.
+            service for creatorlock.app, and counts page visits without cookies (Web Analytics).
           </li>
         </List>
         <p>

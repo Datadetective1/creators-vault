@@ -61,6 +61,17 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           {t.common.skipToContent}
         </a>
         <I18nProvider locale={locale}>{children}</I18nProvider>
+        {/*
+          Cloudflare Web Analytics: cookieless page-visit counts, production
+          only. Listed in the Privacy Policy (section 2 and 5).
+        */}
+        {process.env.VERCEL_ENV === "production" && (
+          <script
+            defer
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            data-cf-beacon='{"token": "27cd339f92114a71affeb33e372affb7"}'
+          />
+        )}
       </body>
     </html>
   );

@@ -4,7 +4,7 @@ import { NextResponse, type NextRequest } from "next/server";
 import { isSupabaseConfigured, publicEnv } from "@/lib/env";
 
 /**
- * Daily keep-alive, called by the Vercel cron in vercel.json.
+ * Keep-alive, called every 6 hours by the Vercel cron in vercel.json.
  *
  * Supabase pauses a free project after 7 days without activity, which takes
  * sign-up, sign-in and password reset down. One tiny read with the public
